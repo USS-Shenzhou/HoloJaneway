@@ -25,9 +25,12 @@ If intersted, the complete source code of the project is available at https://gi
 
 ### Demonstration video
 
-<video controls width="960">
-  <source src="https://us-shenzhou.oss-us-west-1.aliyuncs.com/export.mp4" type="video/mp4" />
-</video>
+<iframe
+  src="https://player.bilibili.com/player.html?bvid=BV13sWv6jESe&page=1&autoplay=0&high_quality=1"
+  style={{width: '100%', maxWidth: 960, aspectRatio: '16 / 9', border: 0}}
+  scrolling="no"
+  allowFullScreen
+></iframe>
 
 :::info
 
