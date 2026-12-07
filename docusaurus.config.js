@@ -1,6 +1,7 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
+const path = require('path');
 const {themes} = require('prism-react-renderer');
 const lightTheme = themes.github;
 const darkTheme = themes.dracula;
@@ -198,6 +199,24 @@ const config = {
       mermaid:true,
     },
     themes:['@docusaurus/theme-mermaid'],
+    plugins: [
+      () => ({
+        name: 'gsnd5130-html-source',
+        configureWebpack() {
+          return {
+            module: {
+              rules: [
+                {
+                  test: /\.html$/,
+                  include: path.resolve(__dirname, 'src/gsnd5130_gp3'),
+                  type: 'asset/source',
+                },
+              ],
+            },
+          };
+        },
+      }),
+    ],
 };
 
 module.exports = config;
